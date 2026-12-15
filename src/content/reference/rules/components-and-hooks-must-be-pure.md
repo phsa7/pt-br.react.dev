@@ -25,7 +25,7 @@ Quando a renderização é mantida pura, o React pode entender como priorizar qu
 Concretamente, isto significa que a lógica de renderização pode ser executada várias vezes de uma forma que permite ao React dar ao usuário uma experiência agradável. No entanto, se o seu componente tiver um efeito colateral não rastreado - como modificar o valor de uma variável global [durante a renderização](#how-does-react-run-your-code) - quando o React executar seu código de renderização novamente, seus efeitos colaterais serão acionados de uma forma que não corresponderá ao que você deseja. Isso geralmente leva a bugs inesperados que podem degradar a forma como seus usuários experimentam seu aplicativo. Você pode ver um [exemplo disso na página Keeping Components Pure](/learn/keeping-components-pure#side-effects-unintended-consequences).
 
 
-#### Como é que o React executa o seu código?? {/*how-does-react-run-your-code*/}
+#### Como é que o React executa o seu código? {/*how-does-react-run-your-code*/}
 
 O React é declarativo: você diz ao React _o que_ renderizar, e o React vai descobrir _como_ melhor exibir isso para o seu usuário. Para fazer isso, o React tem algumas fases onde ele executa seu código. Você não precisa saber sobre todas essas fases para usar bem o React. Mas em um nível alto, você deve saber qual código é executado em um _render_, e o que é executado fora dele.
 
@@ -196,15 +196,15 @@ function ProductDetailPage({ product }) {
 }
 ```
 
-One way to achieve the desired result of updating `document.title` outside of render is to [synchronize the component with `document`](/learn/synchronizing-with-effects).
+Uma forma de obter o resultado desejado, atualizando `document.title` fora da renderização, é [sincronizar o componente com `document`](/learn/synchronizing-with-effects).
 
 Desde que chamar um componente várias vezes seja seguro e não afete a renderização de outros componentes, o React não se importa se é 100% puro no sentido estrito de programação funcional da palavra. É mais importante que [componentes devem ser idempotentes](/reference/rules/components-and-hooks-must-be-pure).
 
 ---
 
-## Props and state são imutáveis {/*props-and-state-are-immutable*/}
+## Props e state são imutáveis {/*props-and-state-are-immutable*/}
 
-As props e o state de um componente são imutáveis [snapshots](learn/state-as-a-snapshot). Nunca altere-os diretamente. Ao invés disso, passe novas props para baixo, e use a função setter de `useState`.
+As props e o state de um componente são imutáveis [snapshots](learn/state-as-a-snapshot). Nunca os altere diretamente. Ao invés disso, passe novas props para baixo, e use a função setter de `useState`.
 
 Você pode pensar nos valores de props e state como snapshots que são atualizados após a renderização. Por esse motivo, você não modifica as variáveis props ou state diretamente: em vez disso, você passa novas props, ou usa a função setter fornecida para dizer ao React que o state precisa ser atualizado na próxima vez que o componente for renderizado.
 
