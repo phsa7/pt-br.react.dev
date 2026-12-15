@@ -1,5 +1,5 @@
 ---
-title: React Performance tracks
+title: Trilhas de Performance do React
 ---
 
 <Intro>

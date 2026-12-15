@@ -1,5 +1,5 @@
 ---
-title: React Meetups
+title: Encontros de React
 ---
 
 <Intro>

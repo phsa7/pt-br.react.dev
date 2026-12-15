@@ -1,5 +1,5 @@
 ---
-title: "React DOM Components"
+title: "Componentes do React DOM"
 ---
 
 <Intro>

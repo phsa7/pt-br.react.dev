@@ -1,5 +1,5 @@
 ---
-title: "Built-in React Hooks"
+title: "Hooks React Integrados"
 ---
 
 <Intro>

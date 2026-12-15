@@ -1,5 +1,5 @@
 ---
-title: 'Synchronizing with Effects'
+title: 'Sincronizando com Effects'
 ---
 
 <Intro>

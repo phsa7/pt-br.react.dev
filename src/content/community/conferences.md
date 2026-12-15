@@ -1,5 +1,5 @@
 ---
-title: React Conferences
+title: Conferências de React
 ---
 
 <Intro>

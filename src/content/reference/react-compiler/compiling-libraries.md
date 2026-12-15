@@ -1,5 +1,5 @@
 ---
-title: Compiling Libraries
+title: Compilando Bibliotecas
 ---
 
 <Intro>

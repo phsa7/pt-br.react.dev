@@ -1,5 +1,5 @@
 ---
-title: 'Separating Events from Effects'
+title: 'Separando Eventos de Effects'
 ---
 
 <Intro>

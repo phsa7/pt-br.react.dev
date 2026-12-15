@@ -1,5 +1,5 @@
 ---
-title: 'Removing Effect Dependencies'
+title: 'Removendo Dependências de Effects'
 ---
 
 <Intro>

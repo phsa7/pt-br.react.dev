@@ -1,5 +1,5 @@
 ---
-title: Preserving and Resetting State
+title: Preservando e Redefinindo Estado
 ---
 
 <Intro>

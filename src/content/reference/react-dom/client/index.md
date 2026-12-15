@@ -1,5 +1,5 @@
 ---
-title: Client React DOM APIs
+title: APIs de cliente do React DOM
 ---
 
 <Intro>

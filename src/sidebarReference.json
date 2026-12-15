@@ -189,11 +189,11 @@
       ]
     },
     {
-      "title": "Components",
+      "title": "Componentes",
       "path": "/reference/react-dom/components",
       "routes": [
         {
-          "title": "Common (e.g. <div>)",
+          "title": "Comuns (ex.: <div>)",
           "path": "/reference/react-dom/components/common"
         },
         {
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "title": "Static APIs",
+      "title": "APIs Estáticas",
       "path": "/reference/react-dom/static",
       "routes": [
         {
@@ -403,7 +403,7 @@
       ]
     },
     {
-      "title": "Compiling Libraries",
+      "title": "Compilando Bibliotecas",
       "path": "/reference/react-compiler/compiling-libraries"
     },
     {
@@ -411,11 +411,11 @@
       "sectionHeader": "React DevTools"
     },
     {
-      "title": "React Performance tracks",
+      "title": "Trilhas de Performance do React",
       "path": "/reference/dev-tools/react-performance-tracks"
     },
     {
-      "title": "React DevTools for agents",
+      "title": "React DevTools para agentes",
       "path": "/reference/dev-tools/react-devtools-cdt-mcp",
       "version": "experimental"
     },
@@ -508,15 +508,15 @@
       "path": "/reference/rules",
       "routes": [
         {
-          "title": "Components and Hooks must be pure",
+          "title": "Componentes e Hooks devem ser puros",
           "path": "/reference/rules/components-and-hooks-must-be-pure"
         },
         {
-          "title": "React calls Components and Hooks",
+          "title": "O React chama Componentes e Hooks",
           "path": "/reference/rules/react-calls-components-and-hooks"
         },
         {
-          "title": "Rules of Hooks",
+          "title": "Regras dos Hooks",
           "path": "/reference/rules/rules-of-hooks"
         }
       ]
@@ -526,11 +526,11 @@
       "sectionHeader": "React Server Components"
     },
     {
-      "title": "Server Components",
+      "title": "Componentes de Servidor",
       "path": "/reference/rsc/server-components"
     },
     {
-      "title": "Server Functions",
+      "title": "Funções do Servidor",
       "path": "/reference/rsc/server-functions"
     },
     {

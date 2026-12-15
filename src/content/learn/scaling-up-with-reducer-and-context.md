@@ -1,5 +1,5 @@
 ---
-title: Scaling Up with Reducer and Context
+title: Escalando com Reducer e Context
 ---
 
 <Intro>
