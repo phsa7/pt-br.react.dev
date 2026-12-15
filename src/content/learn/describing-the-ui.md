@@ -526,33 +526,33 @@ Leia **[Mantendo Seus Componentes Puros](/learn/keeping-components-pure)** para 
 
 </LearnMore>
 
-## Your UI as a tree {/*your-ui-as-a-tree*/}
+## Sua UI como uma árvore {/*your-ui-as-a-tree*/}
 
-React uses trees to model the relationships between components and modules.
+O React usa árvores para modelar as relações entre componentes e módulos.
 
-A React render tree is a representation of the parent and child relationship between components.
+Uma árvore de renderização do React é uma representação da relação de pai e filho entre componentes.
 
 <Diagram name="generic_render_tree" height={250} width={500} alt="Um gráfico em árvore com cinco nós, em que cada nó representa um componente. O nó raiz está localizado no topo do gráfico em árvore e é rotulado 'Root Component'. Ele tem duas setas que descem até dois nós rotulados 'Component A' e 'Component C'. Cada uma das setas é rotulada com 'renders'. 'Component A' tem uma única seta 'renders' para um nó rotulado 'Component B'. 'Component C' tem uma única seta 'renders' para um nó rotulado 'Component D'.">
 
-An example React render tree.
+Um exemplo de árvore de renderização do React.
 
 </Diagram>
 
-Components near the top of the tree, near the root component, are considered top-level components. Components with no child components are leaf components. This categorization of components is useful for understanding data flow and rendering performance.
+Os componentes próximos ao topo da árvore, perto do componente raiz, são considerados componentes de nível superior. Os componentes sem componentes filhos são componentes folha. Essa categorização dos componentes é útil para entender o fluxo de dados e o desempenho da renderização.
 
-Modelling the relationship between JavaScript modules is another useful way to understand your app. We refer to it as a module dependency tree.
+Modelar a relação entre os módulos JavaScript é outra forma útil de entender o seu app. Chamamos isso de árvore de dependência de módulos.
 
-<Diagram name="generic_dependency_tree" height={250} width={500} alt="A tree graph with five nodes. Each node represents a JavaScript module. The top-most node is labelled 'RootModule.js'. It has three arrows extending to the nodes: 'ModuleA.js', 'ModuleB.js', and 'ModuleC.js'. Each arrow is labelled as 'imports'. 'ModuleC.js' node has a single 'imports' arrow that points to a node labelled 'ModuleD.js'.">
+<Diagram name="generic_dependency_tree" height={250} width={500} alt="Um gráfico em árvore com cinco nós. Cada nó representa um módulo JavaScript. O nó mais alto é rotulado 'RootModule.js'. Ele tem três setas que se estendem até os nós 'ModuleA.js', 'ModuleB.js' e 'ModuleC.js'. Cada seta é rotulada como 'imports'. O nó 'ModuleC.js' tem uma única seta 'imports' que aponta para um nó rotulado 'ModuleD.js'.">
 
-An example module dependency tree.
+Um exemplo de árvore de dependência de módulos.
 
 </Diagram>
 
-A dependency tree is often used by build tools to bundle all the relevant JavaScript code for the client to download and render. A large bundle size regresses user experience for React apps. Understanding the module dependency tree is helpful to debug such issues.
+Uma árvore de dependência costuma ser usada por ferramentas de build para empacotar todo o código JavaScript relevante que o cliente vai baixar e renderizar. Um bundle grande piora a experiência do usuário em apps React. Entender a árvore de dependência de módulos ajuda a depurar esse tipo de problema.
 
 <LearnMore path="/learn/understanding-your-ui-as-a-tree">
 
-Read **[Your UI as a Tree](/learn/understanding-your-ui-as-a-tree)** to learn how to create a render and module dependency trees for a React app and how they're useful mental models for improving user experience and performance.
+Leia **[Entendendo sua UI como uma Árvore](/learn/understanding-your-ui-as-a-tree)** para aprender a criar árvores de renderização e de dependência de módulos para um app React, e por que elas são modelos mentais úteis para melhorar a experiência do usuário e o desempenho.
 
 </LearnMore>
 
