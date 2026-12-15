@@ -64,9 +64,9 @@ function App() {
 
 <Note>
 
-Starting in React 19, you can render `<SomeContext>` as a provider.
+A partir do React 19, você pode renderizar `<SomeContext>` como um provider.
 
-In older versions of React, use `<SomeContext.Provider>`.
+Em versões mais antigas do React, use `<SomeContext.Provider>`.
 
 </Note>
 

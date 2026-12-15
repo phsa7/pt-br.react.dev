@@ -80,9 +80,9 @@ Existem duas variações raramente usadas de `useEffect` com diferenças no temp
 * [`useLayoutEffect`](/reference/react/useLayoutEffect) dispara antes do navegador redesenhar a tela. Você pode medir o *layout* aqui.
 * [`useInsertionEffect`](/reference/react/useInsertionEffect) dispara antes do React fazer alterações no DOM. Bibliotecas podem inserir CSS dinâmico aqui.
 
-You can also separate events from Effects:
+Você também pode separar eventos de Effects:
 
-- [`useEffectEvent`](/reference/react/useEffectEvent) creates a non-reactive event to fire from any Effect hook.
+- [`useEffectEvent`](/reference/react/useEffectEvent) cria um evento não reativo para ser disparado a partir de qualquer Hook de Effect.
 ---
 
 ## Performance Hooks {/*performance-hooks*/}

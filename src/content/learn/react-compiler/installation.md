@@ -87,7 +87,7 @@ export default defineConfig({
 ```
 
 <Note>
-In `@vitejs/plugin-react@6.0.0`, the inline Babel option was removed. If you're using an older version, you can use:
+No `@vitejs/plugin-react@6.0.0`, a opção de Babel inline foi removida. Se você estiver usando uma versão anterior, pode usar:
 
 ```js
 // vite.config.js

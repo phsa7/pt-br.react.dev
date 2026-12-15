@@ -89,8 +89,8 @@ Profiling adiciona uma sobrecarga adicional, então **ele é desativado por padr
 
 `<Profiler>` permite que você colete medições de forma programática. Se estiver procurando por um profiler interativo, experimente a guia Profiler na [Ferramenta de desenvolvedor do React](/learn/react-developer-tools). Ela expõe funcionalidades semelhantes a uma extensão de navegador.
 
-Components wrapped in `<Profiler>` will also be marked in the [Component tracks](/reference/dev-tools/react-performance-tracks#components) of React Performance tracks even in profiling builds.
-In development builds, all components are marked in the Components track regardless of whether they're wrapped in `<Profiler>`.
+Componentes envolvidos em `<Profiler>` também serão marcados na [trilha Componentes](/reference/dev-tools/react-performance-tracks#components) das trilhas de Performance do React, mesmo em builds de profiling.
+Em builds de desenvolvimento, todos os componentes são marcados na trilha Componentes, estejam eles envolvidos em `<Profiler>` ou não.
 
 </Note>
 

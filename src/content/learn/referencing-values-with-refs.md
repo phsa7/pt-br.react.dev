@@ -287,7 +287,7 @@ Você também não precisa se preocupar em [evitar a mutação](/learn/updating-
 
 ## Refs e o DOM {/*refs-and-the-dom*/}
 
-You can point a ref to any value. However, the most common use case for a ref is to access a DOM element. For example, this is handy if you want to focus an input programmatically. When you pass a ref to a `ref` attribute in JSX, like `<div ref={myRef}>`, React will put the corresponding DOM element into `myRef.current`. Once the element is removed from the DOM, React will update `myRef.current` to be `null`. You can read more about this in [Manipulating the DOM with Refs.](/learn/manipulating-the-dom-with-refs)
+Você pode apontar um ref para qualquer valor. No entanto, o caso de uso mais comum de um ref é acessar um elemento do DOM. Isso é útil, por exemplo, se você quiser focar um input programaticamente. Quando você passa um ref para um atributo `ref` no JSX, como `<div ref={myRef}>`, o React coloca o elemento do DOM correspondente em `myRef.current`. Quando o elemento é removido do DOM, o React atualiza `myRef.current` para `null`. Você pode ler mais sobre isso em [Manipulando o DOM com Refs.](/learn/manipulating-the-dom-with-refs)
 
 <Recap>
 

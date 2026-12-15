@@ -351,7 +351,7 @@ Tente substituir o `<Avatar>` dentro de `<Card>` com algum texto para ver como o
 
 É possível pensar sobre um componente com a prop `children` como se ele tivesse um "buraco" o qual pode ser "preenchido" por seus componente pais com JSX arbitrária. Você frequentemente usará a prop `children` para wrappers visuais: painéis, grids, etc.
 
-<Illustration src="/images/docs/illustrations/i_children-prop.png" alt='A puzzle-like Card tile with a slot for "children" pieces like text and Avatar' />
+<Illustration src="/images/docs/illustrations/i_children-prop.png" alt='Uma peça de Card no formato de quebra-cabeça, com um encaixe para peças "children", como texto e Avatar' />
 
 ## Como props mudam com o passar do tempo {/*how-props-change-over-time*/}
 

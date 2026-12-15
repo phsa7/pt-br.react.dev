@@ -86,7 +86,7 @@ function MyInput({ ref }) {
 };
 ```
 
-Note that in the code above, the `ref` is no longer passed to the `<input>`.
+Observe que, no código acima, o `ref` não é mais passado para o `<input>`.
 
 
 ```js {7-14}

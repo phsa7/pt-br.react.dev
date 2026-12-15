@@ -121,7 +121,7 @@ Neste exemplo, as verificações do Strict Mode não serão executadas nos compo
 
 <Note>
 
-When `StrictMode` is enabled for a part of the app, React will only enable behaviors that are possible in production. For example, if `<StrictMode>` is not enabled at the root of the app, it will not [re-run Effects an extra time](#fixing-bugs-found-by-re-running-effects-in-development) on initial mount, since this would cause child effects to double fire without the parent effects, which cannot happen in production.
+Quando o `StrictMode` está ativado em uma parte do app, o React só ativa comportamentos que são possíveis em produção. Por exemplo, se `<StrictMode>` não estiver ativado na raiz do app, ele não vai [executar os Effects uma vez a mais](#fixing-bugs-found-by-re-running-effects-in-development) na montagem inicial, já que isso faria os Effects dos filhos dispararem duas vezes sem os Effects dos pais, o que não pode acontecer em produção.
 
 </Note>
 

@@ -1086,7 +1086,7 @@ Aqui, `<Recipe {...recipe} key={recipe.id} />` é um atalho de sintaxe dizendo "
 
 #### Lista com um separador {/*list-with-a-separator*/}
 
-This example renders a famous haiku by Tachibana Hokushi, with each line wrapped in a `<p>` tag. Your job is to insert an `<hr />` separator between each paragraph. Your resulting structure should look like this:
+Este exemplo renderiza um famoso haiku de Tachibana Hokushi, com cada linha envolvida em uma tag `<p>`. Sua tarefa é inserir um separador `<hr />` entre cada parágrafo. A estrutura resultante deve ficar assim:
 
 ```js
 <article>
@@ -1098,7 +1098,7 @@ This example renders a famous haiku by Tachibana Hokushi, with each line wrapped
 </article>
 ```
 
-Um haiku contêm apenas três linhas, mas a solução deve funcionar com qualquer número de linhas. Note que elementos `<hr />` apenas aparecem *entre* os elementos `<p>`, não no começo ou fim!
+Um haiku contém apenas três linhas, mas a solução deve funcionar com qualquer número de linhas. Note que elementos `<hr />` apenas aparecem *entre* os elementos `<p>`, não no começo ou fim!
 
 <Sandpack>
 

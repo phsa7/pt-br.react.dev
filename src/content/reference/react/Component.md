@@ -1302,7 +1302,7 @@ Error Boundaries não capturam erros para:
 
 Para implementar um componente Error Boundary, você precisa fornecer [`static getDerivedStateFromError`](#static-getderivedstatefromerror) que permite que você atualize o estado em resposta a um erro e exiba uma mensagem de erro ao usuário. Você também pode implementar opcionalmente [`componentDidCatch`](#componentdidcatch) para adicionar alguma lógica extra, por exemplo, para registrar o erro em um serviço de análise.
 
-With [`captureOwnerStack`](/reference/react/captureOwnerStack) you can include the Owner Stack during development.
+Com [`captureOwnerStack`](/reference/react/captureOwnerStack), você pode incluir a Pilha de Proprietários (Owner Stack) durante o desenvolvimento.
 
 ```js {9-12,14-27}
 import * as React from 'react';

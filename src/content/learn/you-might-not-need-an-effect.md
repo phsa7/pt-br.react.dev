@@ -97,7 +97,7 @@ Você pode fazer cache (ou ["memoizar"](https://en.wikipedia.org/wiki/Memoizatio
 
 <Note>
 
-[React Compiler](/learn/react-compiler) can automatically memoize expensive calculations for you, eliminating the need for manual `useMemo` in many cases.
+O [React Compiler](/learn/react-compiler) pode memoizar cálculos custosos automaticamente para você, eliminando a necessidade de usar `useMemo` manualmente em muitos casos.
 
 </Note>
 

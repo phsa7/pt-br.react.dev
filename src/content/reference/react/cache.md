@@ -101,7 +101,7 @@ Suponha que `Profile` seja renderizado primeiro. Ele chamará <CodeStep step={1}
 
 Quando `TeamReport` renderizar sua lista de `users` e atingir o mesmo objeto `user`, ele chamará <CodeStep step={2}>`getUserMetrics`</CodeStep> e lerá o resultado do cache.
 
-If `calculateUserMetrics` can be aborted by passing an [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal), you can use [`cacheSignal()`](/reference/react/cacheSignal) to cancel the expensive computation if React has finished rendering. `calculateUserMetrics` may already handle cancellation internally by using `cacheSignal` directly.
+Se `calculateUserMetrics` puder ser abortada recebendo um [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal), você pode usar [`cacheSignal()`](/reference/react/cacheSignal) para cancelar o cálculo custoso caso o React já tenha terminado de renderizar. `calculateUserMetrics` também pode já tratar o cancelamento internamente, usando `cacheSignal` diretamente.
 
 <Pitfall>
 
